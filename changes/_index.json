@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-11-08T03:09:17-0500",
+  "generated": "2026-11-15T08:22:36-0500",
   "first_snapshot": "2025-02-12",
-  "last_snapshot": "2026-11-08",
-  "snapshots": ["2025-02-12", "2026-07-01", "2026-08-04", "2026-08-11", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04", "2026-10-11", "2026-10-18", "2026-10-25", "2026-11-01", "2026-11-08"],
+  "last_snapshot": "2026-11-15",
+  "snapshots": ["2025-02-12", "2026-07-01", "2026-08-04", "2026-08-11", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04", "2026-10-11", "2026-10-18", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-15"],
   "quarantined": ["2026-05-06"],
   "disclaimer": "Built from snapshots of the province's ROLL_ENTRY layer, which publishes no change dates: each change is known only to fall between two snapshot dates. Lineage (from / to) is inferred from overlapping outlines. Verify against registered plans and titles.",
   "munis": {
@@ -119,8 +119,8 @@
     },
     "135": {
       "name": "HANOVER (RM)",
-      "rolls": 376,
-      "outlines": 98
+      "rolls": 390,
+      "outlines": 108
     },
     "138": {
       "name": "LA BROQUERIE (RM)",
@@ -144,8 +144,8 @@
     },
     "144": {
       "name": "LORNE (MUNICIPALITY)",
-      "rolls": 82,
-      "outlines": 55
+      "rolls": 84,
+      "outlines": 57
     },
     "145": {
       "name": "LOUISE (MUNICIPALITY)",
@@ -220,7 +220,7 @@
     "163": {
       "name": "PORTAGE LA PRAIRIE (RM)",
       "rolls": 564,
-      "outlines": 149
+      "outlines": 151
     },
     "164": {
       "name": "RHINELAND (MUNICIPALITY)",
@@ -284,13 +284,13 @@
     },
     "181": {
       "name": "RIDING MOUNTAIN WEST (RM)",
-      "rolls": 224,
-      "outlines": 134
+      "rolls": 227,
+      "outlines": 173
     },
     "182": {
       "name": "ROBLIN (MUNICIPALITY)",
-      "rolls": 108,
-      "outlines": 95
+      "rolls": 110,
+      "outlines": 97
     },
     "183": {
       "name": "YELLOWHEAD (MUNICIPALITY)",
@@ -389,8 +389,8 @@
     },
     "205": {
       "name": "DELORAINE-WINCHESTER (MUNICIPALITY)",
-      "rolls": 137,
-      "outlines": 101
+      "rolls": 204,
+      "outlines": 129
     },
     "206": {
       "name": "WOODLANDS (RM)",
@@ -649,8 +649,8 @@
     },
     "611": {
       "name": "REYNOLDS (RM)",
-      "rolls": 49,
-      "outlines": 30
+      "rolls": 61,
+      "outlines": 42
     },
     "612": {
       "name": "STUARTBURN (RM)",
