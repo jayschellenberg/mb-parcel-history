@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-11-17T09:33:39-0500",
+  "generated": "2026-11-22T03:08:52-0500",
   "first_snapshot": "2025-02-12",
-  "last_snapshot": "2026-11-17",
-  "snapshots": ["2025-02-12", "2026-07-01", "2026-08-04", "2026-08-11", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04", "2026-10-11", "2026-10-18", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-15", "2026-11-17"],
+  "last_snapshot": "2026-11-22",
+  "snapshots": ["2025-02-12", "2026-07-01", "2026-08-04", "2026-08-11", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04", "2026-10-11", "2026-10-18", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-15", "2026-11-17", "2026-11-22"],
   "quarantined": ["2026-05-06"],
   "disclaimer": "Built from snapshots of the province's ROLL_ENTRY layer, which publishes no change dates: each change is known only to fall between two snapshot dates. Lineage (from / to) is inferred from overlapping outlines. Verify against registered plans and titles.",
   "munis": {
@@ -69,8 +69,8 @@
     },
     "119": {
       "name": "DE SALABERRY (RM)",
-      "rolls": 82,
-      "outlines": 49
+      "rolls": 91,
+      "outlines": 52
     },
     "120": {
       "name": "DUFFERIN (RM)",
@@ -119,8 +119,8 @@
     },
     "135": {
       "name": "HANOVER (RM)",
-      "rolls": 390,
-      "outlines": 108
+      "rolls": 393,
+      "outlines": 110
     },
     "138": {
       "name": "LA BROQUERIE (RM)",
@@ -144,8 +144,8 @@
     },
     "144": {
       "name": "LORNE (MUNICIPALITY)",
-      "rolls": 84,
-      "outlines": 57
+      "rolls": 86,
+      "outlines": 59
     },
     "145": {
       "name": "LOUISE (MUNICIPALITY)",
@@ -320,7 +320,7 @@
     "189": {
       "name": "SPRINGFIELD (RM)",
       "rolls": 222,
-      "outlines": 48
+      "outlines": 50
     },
     "190": {
       "name": "STANLEY (RM)",
@@ -390,7 +390,7 @@
     "205": {
       "name": "DELORAINE-WINCHESTER (MUNICIPALITY)",
       "rolls": 204,
-      "outlines": 129
+      "outlines": 136
     },
     "206": {
       "name": "WOODLANDS (RM)",
@@ -689,8 +689,8 @@
     },
     "702": {
       "name": "INDIGENOUS&NORTHERN RELATIONS (702)",
-      "rolls": 16,
-      "outlines": 3
+      "rolls": 18,
+      "outlines": 5
     },
     "703": {
       "name": "INDIGENOUS&NORTHERN RELATIONS (703)",
@@ -741,6 +741,11 @@
       "name": "HERB LAKE LANDING (NORTHERN SETTLEMENT)",
       "rolls": 25,
       "outlines": 24
+    },
+    "741": {
+      "name": "AGHAMING (NORTHERN SETTLEMENT)",
+      "rolls": 2,
+      "outlines": 2
     },
     "744": {
       "name": "BERENS RIVER (NORTHERN COMMUNITY)",
