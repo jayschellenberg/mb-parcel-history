@@ -1,6 +1,6 @@
 # mb-parcel-history
 
-Status: Maintained | Next: tbd | Blocked: none | Updated: 2026-11-01
+Status: Maintained | Next: tbd | Blocked: none | Updated: 2026-12-02
 
 Per-municipality **historical** snapshot shards for the Manitoba parcel
 search webapp's "as-of-year" (historical compare) view. Served as static
@@ -21,6 +21,7 @@ Designations). All data is Province of Manitoba open data.
 ```
 <year>/
   manifest.json            # layer dates + muni list (name + parcel count)
+  search.json.gz           # find-box lookup: every parcel's roll, address, muni and a point inside it
   parcels/<muni_no>.json   # GeoJSON FeatureCollection, simplified (~10 m), EPSG:4326
   zoning/<muni_no>.json
   devplan/<muni_no>.json
