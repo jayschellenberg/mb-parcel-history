@@ -21,7 +21,6 @@ Designations). All data is Province of Manitoba open data.
 ```
 <year>/
   manifest.json            # layer dates + muni list (name + parcel count)
-  search.json.gz           # find-box lookup: every parcel's roll, address, muni and a point inside it
   parcels/<muni_no>.json   # GeoJSON FeatureCollection, simplified (~10 m), EPSG:4326
   zoning/<muni_no>.json
   devplan/<muni_no>.json
