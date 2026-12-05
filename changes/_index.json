@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "generated": "2026-11-29T07:43:41-0500",
+  "generated": "2026-12-05T09:06:19-0500",
   "first_snapshot": "2025-02-12",
-  "last_snapshot": "2026-11-29",
-  "snapshots": ["2025-02-12", "2026-07-01", "2026-08-04", "2026-08-11", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04", "2026-10-11", "2026-10-18", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-15", "2026-11-17", "2026-11-22", "2026-11-29"],
+  "last_snapshot": "2026-12-05",
+  "snapshots": ["2025-02-12", "2026-07-01", "2026-08-04", "2026-08-11", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04", "2026-10-11", "2026-10-18", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-15", "2026-11-17", "2026-11-22", "2026-11-29", "2026-12-05"],
   "quarantined": ["2026-05-06"],
   "disclaimer": "Built from snapshots of the province's ROLL_ENTRY layer, which publishes no change dates: each change is known only to fall between two snapshot dates. Lineage (from / to) is inferred from overlapping outlines. Verify against registered plans and titles.",
   "munis": {
     "101": {
       "name": "ELLICE-ARCHIE (RM)",
-      "rolls": 28,
-      "outlines": 26
+      "rolls": 33,
+      "outlines": 30
     },
     "102": {
       "name": "ARGYLE (RM)",
@@ -29,8 +29,8 @@
     },
     "109": {
       "name": "BRENDA-WASKADA (MUNICIPALITY)",
-      "rolls": 3,
-      "outlines": 2
+      "rolls": 5,
+      "outlines": 3
     },
     "110": {
       "name": "BROKENHEAD (RM)",
@@ -124,8 +124,8 @@
     },
     "138": {
       "name": "LA BROQUERIE (RM)",
-      "rolls": 107,
-      "outlines": 56
+      "rolls": 109,
+      "outlines": 57
     },
     "139": {
       "name": "LAC DU BONNET (RM)",
@@ -139,8 +139,8 @@
     },
     "143": {
       "name": "LAKESHORE (RM)",
-      "rolls": 117,
-      "outlines": 108
+      "rolls": 120,
+      "outlines": 111
     },
     "144": {
       "name": "LORNE (MUNICIPALITY)",
@@ -154,8 +154,8 @@
     },
     "146": {
       "name": "MACDONALD (RM)",
-      "rolls": 696,
-      "outlines": 198
+      "rolls": 776,
+      "outlines": 202
     },
     "147": {
       "name": "MCCREARY (MUNICIPALITY)",
@@ -174,13 +174,13 @@
     },
     "152": {
       "name": "MORRIS (RM)",
-      "rolls": 87,
-      "outlines": 61
+      "rolls": 109,
+      "outlines": 81
     },
     "153": {
       "name": "BOISSEVAIN-MORTON (MUNICIPALITY)",
-      "rolls": 33,
-      "outlines": 29
+      "rolls": 35,
+      "outlines": 31
     },
     "154": {
       "name": "MOSSEY RIVER (MUNICIPALITY)",
@@ -224,8 +224,8 @@
     },
     "164": {
       "name": "RHINELAND (MUNICIPALITY)",
-      "rolls": 75,
-      "outlines": 51
+      "rolls": 78,
+      "outlines": 52
     },
     "165": {
       "name": "RITCHOT (RM)",
@@ -334,8 +334,8 @@
     },
     "193": {
       "name": "SWAN VALLEY WEST (MUNICIPALITY)",
-      "rolls": 56,
-      "outlines": 40
+      "rolls": 62,
+      "outlines": 46
     },
     "194": {
       "name": "TACHE (RM)",
@@ -364,8 +364,8 @@
     },
     "199": {
       "name": "WALLACE-WOODWORTH (RM)",
-      "rolls": 814,
-      "outlines": 79
+      "rolls": 816,
+      "outlines": 80
     },
     "200": {
       "name": "WESTLAKE-GLADSTONE (MUNICIPALITY)",
@@ -479,8 +479,8 @@
     },
     "407": {
       "name": "CARBERRY (TOWN)",
-      "rolls": 9,
-      "outlines": 5
+      "rolls": 12,
+      "outlines": 7
     },
     "409": {
       "name": "CARMAN (TOWN)",
@@ -519,8 +519,8 @@
     },
     "443": {
       "name": "RIVERDALE  (MUNICIPALITY)",
-      "rolls": 86,
-      "outlines": 10
+      "rolls": 87,
+      "outlines": 11
     },
     "445": {
       "name": "RUSSELL-BINSCARTH (MUNICIPALITY)",
@@ -539,8 +539,8 @@
     },
     "449": {
       "name": "SOURIS-GLENWOOD (MUNICIPALITY)",
-      "rolls": 32,
-      "outlines": 31
+      "rolls": 35,
+      "outlines": 35
     },
     "451": {
       "name": "STEINBACH (CITY)",
@@ -609,8 +609,8 @@
     },
     "602": {
       "name": "ARMSTRONG (RM)",
-      "rolls": 35,
-      "outlines": 24
+      "rolls": 37,
+      "outlines": 26
     },
     "603": {
       "name": "CHURCHILL (TOWN)",
@@ -639,13 +639,13 @@
     },
     "609": {
       "name": "HARRISON PARK (MUNICIPALITY)",
-      "rolls": 50,
-      "outlines": 40
+      "rolls": 53,
+      "outlines": 43
     },
     "610": {
       "name": "PINEY (RM)",
-      "rolls": 190,
-      "outlines": 53
+      "rolls": 203,
+      "outlines": 60
     },
     "611": {
       "name": "REYNOLDS (RM)",
