@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "generated": "2026-12-13T03:07:45-0500",
+  "generated": "2026-12-20T03:10:03-0500",
   "first_snapshot": "2025-02-12",
-  "last_snapshot": "2026-12-13",
-  "snapshots": ["2025-02-12", "2026-07-01", "2026-08-04", "2026-08-11", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04", "2026-10-11", "2026-10-18", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-15", "2026-11-17", "2026-11-22", "2026-11-29", "2026-12-05", "2026-12-06", "2026-12-13"],
+  "last_snapshot": "2026-12-20",
+  "snapshots": ["2025-02-12", "2026-07-01", "2026-08-04", "2026-08-11", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04", "2026-10-11", "2026-10-18", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-15", "2026-11-17", "2026-11-22", "2026-11-29", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-20"],
   "quarantined": ["2026-05-06"],
   "disclaimer": "Built from snapshots of the province's ROLL_ENTRY layer, which publishes no change dates: each change is known only to fall between two snapshot dates. Lineage (from / to) is inferred from overlapping outlines. Verify against registered plans and titles.",
   "munis": {
     "101": {
       "name": "ELLICE-ARCHIE (RM)",
-      "rolls": 33,
-      "outlines": 30
+      "rolls": 42,
+      "outlines": 39
     },
     "102": {
       "name": "ARGYLE (RM)",
@@ -24,8 +24,8 @@
     },
     "107": {
       "name": "OAKVIEW (RM)",
-      "rolls": 54,
-      "outlines": 43
+      "rolls": 66,
+      "outlines": 54
     },
     "109": {
       "name": "BRENDA-WASKADA (MUNICIPALITY)",
@@ -59,8 +59,8 @@
     },
     "116": {
       "name": "CORNWALLIS (RM)",
-      "rolls": 43,
-      "outlines": 30
+      "rolls": 49,
+      "outlines": 36
     },
     "118": {
       "name": "DAUPHIN (RM)",
@@ -84,8 +84,8 @@
     },
     "122": {
       "name": "TWO BORDERS (MUNICIPALITY)",
-      "rolls": 13,
-      "outlines": 9
+      "rolls": 15,
+      "outlines": 10
     },
     "124": {
       "name": "ELTON (RM)",
@@ -115,7 +115,7 @@
     "133": {
       "name": "GREY (RM)",
       "rolls": 52,
-      "outlines": 38
+      "outlines": 39
     },
     "135": {
       "name": "HANOVER (RM)",
@@ -139,18 +139,18 @@
     },
     "143": {
       "name": "LAKESHORE (RM)",
-      "rolls": 120,
-      "outlines": 111
+      "rolls": 124,
+      "outlines": 116
     },
     "144": {
       "name": "LORNE (MUNICIPALITY)",
-      "rolls": 86,
-      "outlines": 59
+      "rolls": 90,
+      "outlines": 63
     },
     "145": {
       "name": "LOUISE (MUNICIPALITY)",
-      "rolls": 73,
-      "outlines": 33
+      "rolls": 75,
+      "outlines": 35
     },
     "146": {
       "name": "MACDONALD (RM)",
@@ -174,13 +174,13 @@
     },
     "152": {
       "name": "MORRIS (RM)",
-      "rolls": 109,
-      "outlines": 81
+      "rolls": 128,
+      "outlines": 103
     },
     "153": {
       "name": "BOISSEVAIN-MORTON (MUNICIPALITY)",
-      "rolls": 35,
-      "outlines": 31
+      "rolls": 37,
+      "outlines": 34
     },
     "154": {
       "name": "MOSSEY RIVER (MUNICIPALITY)",
@@ -189,8 +189,8 @@
     },
     "155": {
       "name": "NORTH CYPRESS-LANGFORD (MUNICIPALITY)",
-      "rolls": 234,
-      "outlines": 65
+      "rolls": 236,
+      "outlines": 66
     },
     "156": {
       "name": "NORTH NORFOLK (MUNICIPALITY)",
@@ -204,8 +204,8 @@
     },
     "159": {
       "name": "MINTO-ODANAH (RM)",
-      "rolls": 75,
-      "outlines": 17
+      "rolls": 77,
+      "outlines": 18
     },
     "161": {
       "name": "PEMBINA (MUNICIPALITY)",
@@ -224,8 +224,8 @@
     },
     "164": {
       "name": "RHINELAND (MUNICIPALITY)",
-      "rolls": 78,
-      "outlines": 52
+      "rolls": 90,
+      "outlines": 58
     },
     "165": {
       "name": "RITCHOT (RM)",
@@ -264,8 +264,8 @@
     },
     "175": {
       "name": "STE ANNE (RM)",
-      "rolls": 101,
-      "outlines": 30
+      "rolls": 102,
+      "outlines": 31
     },
     "176": {
       "name": "ST CLEMENTS (RM)",
@@ -284,8 +284,8 @@
     },
     "181": {
       "name": "RIDING MOUNTAIN WEST (RM)",
-      "rolls": 235,
-      "outlines": 181
+      "rolls": 237,
+      "outlines": 183
     },
     "182": {
       "name": "ROBLIN (MUNICIPALITY)",
@@ -294,13 +294,13 @@
     },
     "183": {
       "name": "YELLOWHEAD (MUNICIPALITY)",
-      "rolls": 30,
-      "outlines": 19
+      "rolls": 32,
+      "outlines": 21
     },
     "184": {
       "name": "SIFTON (RM)",
       "rolls": 190,
-      "outlines": 84
+      "outlines": 86
     },
     "185": {
       "name": "WEST INTERLAKE (RM)",
@@ -309,8 +309,8 @@
     },
     "187": {
       "name": "GLENBORO-SOUTH CYPRESS (MUNICIPALITY)",
-      "rolls": 38,
-      "outlines": 26
+      "rolls": 41,
+      "outlines": 28
     },
     "188": {
       "name": "NORFOLK TREHERNE (MUNICIPALITY)",
@@ -339,8 +339,8 @@
     },
     "194": {
       "name": "TACHE (RM)",
-      "rolls": 127,
-      "outlines": 40
+      "rolls": 154,
+      "outlines": 55
     },
     "195": {
       "name": "THOMPSON (RM)",
@@ -384,13 +384,13 @@
     },
     "203": {
       "name": "WHITEMOUTH (RM)",
-      "rolls": 1017,
-      "outlines": 351
+      "rolls": 1021,
+      "outlines": 360
     },
     "205": {
       "name": "DELORAINE-WINCHESTER (MUNICIPALITY)",
-      "rolls": 210,
-      "outlines": 142
+      "rolls": 264,
+      "outlines": 156
     },
     "206": {
       "name": "WOODLANDS (RM)",
@@ -419,8 +419,8 @@
     },
     "331": {
       "name": "HAMIOTA  (MUNICIPALITY)",
-      "rolls": 26,
-      "outlines": 18
+      "rolls": 28,
+      "outlines": 19
     },
     "333": {
       "name": "LAC DU BONNET (TOWN)",
@@ -489,8 +489,8 @@
     },
     "411": {
       "name": "DAUPHIN (CITY)",
-      "rolls": 18,
-      "outlines": 14
+      "rolls": 22,
+      "outlines": 18
     },
     "429": {
       "name": "MELITA (TOWN)",
@@ -499,8 +499,8 @@
     },
     "431": {
       "name": "MINNEDOSA (TOWN)",
-      "rolls": 57,
-      "outlines": 30
+      "rolls": 59,
+      "outlines": 32
     },
     "433": {
       "name": "MORDEN (CITY)",
@@ -539,8 +539,8 @@
     },
     "449": {
       "name": "SOURIS-GLENWOOD (MUNICIPALITY)",
-      "rolls": 35,
-      "outlines": 35
+      "rolls": 37,
+      "outlines": 37
     },
     "451": {
       "name": "STEINBACH (CITY)",
@@ -565,7 +565,7 @@
     "461": {
       "name": "VIRDEN (TOWN)",
       "rolls": 1631,
-      "outlines": 31
+      "outlines": 33
     },
     "463": {
       "name": "WINKLER (CITY)",
@@ -639,8 +639,8 @@
     },
     "609": {
       "name": "HARRISON PARK (MUNICIPALITY)",
-      "rolls": 53,
-      "outlines": 43
+      "rolls": 70,
+      "outlines": 55
     },
     "610": {
       "name": "PINEY (RM)",
