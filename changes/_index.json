@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-20T03:10:03-0500",
+  "generated": "2026-12-27T03:08:05-0500",
   "first_snapshot": "2025-02-12",
-  "last_snapshot": "2026-12-20",
-  "snapshots": ["2025-02-12", "2026-07-01", "2026-08-04", "2026-08-11", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04", "2026-10-11", "2026-10-18", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-15", "2026-11-17", "2026-11-22", "2026-11-29", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-20"],
+  "last_snapshot": "2026-12-27",
+  "snapshots": ["2025-02-12", "2026-07-01", "2026-08-04", "2026-08-11", "2026-09-06", "2026-09-13", "2026-09-20", "2026-09-27", "2026-10-04", "2026-10-11", "2026-10-18", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-15", "2026-11-17", "2026-11-22", "2026-11-29", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-20", "2026-12-27"],
   "quarantined": ["2026-05-06"],
   "disclaimer": "Built from snapshots of the province's ROLL_ENTRY layer, which publishes no change dates: each change is known only to fall between two snapshot dates. Lineage (from / to) is inferred from overlapping outlines. Verify against registered plans and titles.",
   "munis": {
@@ -44,8 +44,8 @@
     },
     "112": {
       "name": "CARTIER (RM)",
-      "rolls": 31,
-      "outlines": 18
+      "rolls": 33,
+      "outlines": 20
     },
     "114": {
       "name": "CLANWILLIAM-ERICKSON (MUNICIPALITY)",
@@ -74,8 +74,8 @@
     },
     "120": {
       "name": "DUFFERIN (RM)",
-      "rolls": 76,
-      "outlines": 57
+      "rolls": 78,
+      "outlines": 59
     },
     "121": {
       "name": "EAST ST PAUL (RM)",
@@ -119,8 +119,8 @@
     },
     "135": {
       "name": "HANOVER (RM)",
-      "rolls": 393,
-      "outlines": 110
+      "rolls": 395,
+      "outlines": 111
     },
     "138": {
       "name": "LA BROQUERIE (RM)",
@@ -144,8 +144,8 @@
     },
     "144": {
       "name": "LORNE (MUNICIPALITY)",
-      "rolls": 90,
-      "outlines": 63
+      "rolls": 99,
+      "outlines": 72
     },
     "145": {
       "name": "LOUISE (MUNICIPALITY)",
@@ -169,8 +169,8 @@
     },
     "151": {
       "name": "MONTCALM (RM)",
-      "rolls": 35,
-      "outlines": 25
+      "rolls": 37,
+      "outlines": 27
     },
     "152": {
       "name": "MORRIS (RM)",
@@ -209,8 +209,8 @@
     },
     "161": {
       "name": "PEMBINA (MUNICIPALITY)",
-      "rolls": 31,
-      "outlines": 23
+      "rolls": 44,
+      "outlines": 32
     },
     "162": {
       "name": "PIPESTONE (RM)",
@@ -244,8 +244,8 @@
     },
     "169": {
       "name": "ROLAND (RM)",
-      "rolls": 24,
-      "outlines": 13
+      "rolls": 28,
+      "outlines": 16
     },
     "170": {
       "name": "ROSEDALE (RM)",
@@ -389,8 +389,8 @@
     },
     "205": {
       "name": "DELORAINE-WINCHESTER (MUNICIPALITY)",
-      "rolls": 264,
-      "outlines": 156
+      "rolls": 298,
+      "outlines": 167
     },
     "206": {
       "name": "WOODLANDS (RM)",
@@ -489,8 +489,8 @@
     },
     "411": {
       "name": "DAUPHIN (CITY)",
-      "rolls": 22,
-      "outlines": 18
+      "rolls": 24,
+      "outlines": 20
     },
     "429": {
       "name": "MELITA (TOWN)",
@@ -569,8 +569,8 @@
     },
     "463": {
       "name": "WINKLER (CITY)",
-      "rolls": 5060,
-      "outlines": 201
+      "rolls": 5064,
+      "outlines": 211
     },
     "465": {
       "name": "WINNIPEG BEACH (TOWN)",
